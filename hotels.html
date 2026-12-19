@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Hotels | Bliss Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="page-hero page-hero-hotels"><div class="container reveal"><span class="eyebrow eyebrow-light">FIND YOUR NEXT FAVOURITE</span><h1>Places to <em>belong.</em></h1><p>Explore stays selected to make every journey feel special.</p></div></section>
+    <section class="section container listing-section">
+      <div class="listing-top"><div><span class="eyebrow">THE COLLECTION</span><h2>Explore our stays</h2><p class="muted" id="resultCount">Browse our handpicked collection.</p></div></div>
+      <div class="filter-bar">
+        <label class="filter-control"><span>Search</span><input id="hotelSearch" type="search" placeholder="City or hotel name"></label>
+        <label class="filter-control"><span>Destination</span><select id="cityFilter"><option value="">All destinations</option><option>Indore</option><option>Bhopal</option><option>Udaipur</option><option>Jaipur</option><option>Goa</option><option>Manali</option></select></label>
+        <label class="filter-control"><span>Maximum price / night</span><select id="priceFilter"><option value="999999">Any price</option><option value="3000">Up to ₹3,000</option><option value="4500">Up to ₹4,500</option><option value="6000">Up to ₹6,000</option></select></label>
+        <button class="button button-dark filter-reset" id="clearFilters" type="button">Clear filters</button>
+      </div>
+      <div class="hotel-grid listing-grid" id="hotelResults"></div>
+      <div class="empty-state hidden" id="noHotels"><span>✧</span><h3>No stays found</h3><p>Try changing your search or filters.</p></div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>

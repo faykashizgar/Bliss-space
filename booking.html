@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Your Booking | Bliss Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main class="section container booking-page">
+    <div class="page-intro reveal"><span class="eyebrow">YOUR NEXT CHAPTER</span><h1>Make it <em>official.</em></h1><p>Share a few details to complete your demo reservation.</p></div>
+    <div class="booking-layout">
+      <form class="form-card reveal" id="bookingForm" novalidate>
+        <h2>Guest information</h2>
+        <div class="form-grid">
+          <label class="form-field"><span>Full name</span><input name="name" required placeholder="Your full name"></label>
+          <label class="form-field"><span>Email address</span><input name="email" type="email" required placeholder="you@example.com"></label>
+          <label class="form-field"><span>Phone number</span><input name="phone" type="tel" required pattern="[0-9+\-\s]{8,15}" placeholder="+91 98765 43210"></label>
+          <label class="form-field"><span>Number of guests</span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <label class="form-field"><span>Check-in</span><input name="checkin" id="bookingCheckin" type="date" required></label>
+          <label class="form-field"><span>Check-out</span><input name="checkout" id="bookingCheckout" type="date" required></label>
+        </div>
+        <label class="form-field full-field"><span>Special requests <small>(optional)</small></span><textarea name="requests" rows="4" placeholder="Anything that would make your stay more comfortable?"></textarea></label>
+        <div class="demo-notice"><strong>Demo booking:</strong> This project does not process real payments or create a real hotel reservation.</div>
+        <button class="button button-dark button-wide" type="submit">Confirm demo booking <span>→</span></button>
+        <p class="form-message" id="bookingMessage" role="status"></p>
+      </form>
+      <aside class="booking-summary reveal" id="bookingSummary"><span class="eyebrow">YOUR SELECTION</span><h2>Booking summary</h2><div id="summaryContent"></div></aside>
+    </div>
+    <section class="confirmation-card hidden" id="bookingConfirmation" aria-live="polite"></section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>

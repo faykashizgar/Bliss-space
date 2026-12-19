@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover exceptional stays with Bliss Space, your premium hotel booking experience.">
+  <title>Bliss Space | Exceptional Stays, Effortless Journeys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="hero hero-home">
+      <div class="hero-shade"></div>
+      <div class="hero-3d-wrap" aria-label="Interactive 3D luxury hotel model">
+        <canvas id="hotel3D" aria-label="3D model of a modern luxury hotel"></canvas>
+        <div class="model-caption"><span class="model-live-dot"></span> INTERACTIVE 3D EXPERIENCE</div>
+        <div class="model-controls"><button type="button" id="modelRotate" aria-label="Pause or resume rotation">Ⅱ</button><button type="button" id="modelReset" aria-label="Reset 3D view">↺</button></div>
+        <div class="model-hint">DRAG TO ROTATE · SCROLL TO ZOOM</div>
+      </div>
+      <div class="container hero-content reveal">
+        <span class="eyebrow eyebrow-light">THE ART OF A PERFECT STAY</span>
+        <h1>Find your place<br>in the <em>extraordinary.</em></h1>
+        <p>Thoughtfully selected stays. Beautiful destinations. Moments worth remembering.</p>
+        <a class="button button-gold" href="hotels.html">Explore our stays <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span> CURATED FOR THE WAY YOU TRAVEL</div>
+    </section>
+
+    <section class="search-wrap container reveal">
+      <form class="search-panel" id="homeSearch">
+        <label class="search-field"><span>DESTINATION</span><input id="homeDestination" type="text" placeholder="City or hotel name" autocomplete="off"></label>
+        <label class="search-field"><span>CHECK IN</span><input id="homeCheckin" type="date" required></label>
+        <label class="search-field"><span>CHECK OUT</span><input id="homeCheckout" type="date" required></label>
+        <label class="search-field"><span>GUESTS</span><select id="homeGuests"><option value="1">1 Guest</option><option value="2" selected>2 Guests</option><option value="3">3 Guests</option><option value="4">4 Guests</option><option value="5">5 Guests</option><option value="6">6 Guests</option></select></label>
+        <button class="button button-dark search-submit" type="submit">Find a stay <span>→</span></button>
+      </form>
+      <p class="form-message" id="homeSearchMessage" role="status"></p>
+    </section>
+
+    <section class="section container section-spacious">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">A WORLD OF BEAUTIFUL STAYS</span><h2>Stay somewhere<br><em>remarkable.</em></h2></div>
+        <div class="heading-aside"><p>From serene escapes to vibrant city retreats, discover a stay that feels just right.</p><a class="text-link" href="hotels.html">View all hotels <span>↗</span></a></div>
+      </div>
+      <div class="hotel-grid" data-featured-hotels></div>
+    </section>
+
+    <section class="experience-band">
+      <div class="container experience-inner reveal">
+        <div><span class="eyebrow eyebrow-light">THE BLISS SPACE DIFFERENCE</span><h2>More than a room.<br><em>A feeling.</em></h2></div>
+        <p>We believe the right stay changes the way you experience a destination. That's why every detail is chosen with care, comfort and character in mind.</p>
+        <a class="button button-outline-light" href="about.html">Discover our story <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section container section-spacious">
+      <div class="section-heading reveal"><div><span class="eyebrow">TRAVEL, THOUGHTFULLY</span><h2>Every detail,<br><em>considered.</em></h2></div></div>
+      <div class="benefit-grid">
+        <article class="benefit-card reveal"><span class="benefit-number">01</span><div class="benefit-icon">✧</div><h3>Curated quality</h3><p>Stays selected for their comfort, character and attention to detail.</p></article>
+        <article class="benefit-card reveal"><span class="benefit-number">02</span><div class="benefit-icon">⌖</div><h3>Beautiful locations</h3><p>Find the right setting, from peaceful lakesides to lively city centres.</p></article>
+        <article class="benefit-card reveal"><span class="benefit-number">03</span><div class="benefit-icon">♡</div><h3>Easy planning</h3><p>A clear, simple booking experience from discovery to confirmation.</p></article>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script type="module" src="js/hotel-3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Bliss Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="page-hero page-hero-contact"><div class="container reveal"><span class="eyebrow eyebrow-light">WE'RE HERE TO HELP</span><h1>Let's start a <em>conversation.</em></h1><p>Questions, feedback or a little help planning? Send us a note.</p></div></section>
+    <section class="section container contact-layout">
+      <div class="contact-copy reveal"><span class="eyebrow">GET IN TOUCH</span><h2>Good journeys<br>start with a <em>hello.</em></h2><p class="muted">This is a sample contact page for the Bliss Space project. Use the form to try the front-end validation.</p>
+        <div class="contact-detail"><span class="contact-symbol">✉</span><div><small>EMAIL</small><strong>hello@blissspace.example</strong></div></div>
+        <div class="contact-detail"><span class="contact-symbol">⌖</span><div><small>LOCATION</small><strong>Bhopal, Madhya Pradesh, India</strong></div></div>
+        <div class="contact-detail"><span class="contact-symbol">◷</span><div><small>SUPPORT HOURS</small><strong>Monday – Saturday · 9 AM – 6 PM</strong></div></div>
+      </div>
+      <form class="form-card contact-form reveal" id="contactForm" novalidate>
+        <h2>Send us a message</h2>
+        <label class="form-field"><span>Your name</span><input name="name" required placeholder="Full name"></label>
+        <label class="form-field"><span>Email address</span><input name="email" type="email" required placeholder="you@example.com"></label>
+        <label class="form-field"><span>Subject</span><select name="subject" required><option value="">Choose a subject</option><option>Booking enquiry</option><option>Hotel information</option><option>Feedback</option><option>Other</option></select></label>
+        <label class="form-field"><span>Your message</span><textarea name="message" rows="5" required minlength="10" placeholder="How can we help?"></textarea></label>
+        <button class="button button-dark button-wide" type="submit">Send message <span>→</span></button>
+        <p class="form-message" id="contactMessage" role="status"></p>
+        <p class="fine-print">Demo form only — messages are not sent to a live inbox.</p>
+      </form>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>
